@@ -1,14 +1,16 @@
-# JohnBrittonCV
+# John Britton’s interactive CV
 
-Interactive CV and chatbot for John Britton, doctoral psychology student.
+I’m a clinical psychology doctoral student. I built this site so you can browse my CV or ask a question about my experience. The chatbot looks up relevant sections of my CV and cites them in its answer.
 
-## Repository
+[Open my interactive CV](https://jcbritton23.github.io/JohnBrittonCV/)
 
-This project is hosted at: [https://github.com/jcbritton23/JohnBrittonCV](https://github.com/jcbritton23/JohnBrittonCV)
+## Selected projects
 
-## Live Site
+- [LocalScribe](https://github.com/jcbritton23/LocalScribe) runs on a clinician’s computer and turns dictation into draft notes and reports.
+- [Chatbot safety](https://github.com/jcbritton23/LeanClinicalReasoner) shows how I tested what a chatbot should ask next when someone mentions suicidal thoughts.
+- [Behavioral activation](https://github.com/jcbritton23/BA-Core-Lean) shows how I translated a question about rest and avoidance into predictions I could check against data.
 
-Once deployed, the site will be available at: [https://jcbritton23.github.io/JohnBrittonCV/](https://jcbritton23.github.io/JohnBrittonCV/)
+## Development
 
 ## 🚀 Quick Start
 
@@ -240,4 +242,4 @@ VITE_OPENAI_API_KEY=sk-...yourkey...
 
 **Troubleshooting:**
 - If you see a white screen or the chatbot fails to load, double-check your `.env` file and ensure the key is named `VITE_OPENAI_API_KEY`.
-- After editing `.env`, always restart your dev server. 
+- After editing `.env`, always restart your dev server.
