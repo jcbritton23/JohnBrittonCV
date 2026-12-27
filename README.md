@@ -1,13 +1,16 @@
 # John Britton’s interactive CV
 
-I’m a clinical psychology doctoral student. I built this site so you can browse my CV or ask a question about my experience. The chatbot looks up relevant sections of my CV and cites them in its answer.
+I’m a clinical psychology doctoral intern. I build AI tools for clinical work and test how safely they respond to people. I built this site so you can browse my CV or ask a question about my experience. The chatbot looks up relevant sections of my CV and cites them in its answer.
 
 [Open my interactive CV](https://jcbritton23.github.io/JohnBrittonCV/)
 
 ## Selected projects
 
-- [LocalScribe](https://github.com/jcbritton23/LocalScribe) runs on a clinician’s computer and turns dictation into draft notes and reports.
-- [Chatbot safety](https://github.com/jcbritton23/LeanClinicalReasoner) shows how I tested what a chatbot should ask next when someone mentions suicidal thoughts.
+- [LocalScribe](https://github.com/jcbritton23/LocalScribe) is a clinical documentation app I shipped for Windows and Mac. Feedback from nine clinicians and trainees shaped how it handles long reports.
+- [Jev on MentalBench](https://github.com/jcbritton23/jev-mentalbench-study) shows how I tested a new AI decision model on fictional mental health cases for about $17.
+- [Chatbot safety](https://github.com/jcbritton23/LeanClinicalReasoner) shows how I used simulated conversations to find and reduce unnecessary crisis recommendations.
+- [J-space](https://github.com/jcbritton23/jspace-clinical-safety) explores why a chatbot can recognize suicide risk and still give harmful advice.
+
 - [Behavioral activation](https://github.com/jcbritton23/BA-Core-Lean) shows how I translated a question about rest and avoidance into predictions I could check against data.
 
 ## Development
